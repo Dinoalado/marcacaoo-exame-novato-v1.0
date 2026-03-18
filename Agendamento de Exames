@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Agendamento de Exames</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Escolha o Médico</h2>
+
+<select id="medico">
+<option value="">-- Escolha um médico --</option>
+<option value="gilberto">Dr Gilberto Boechat</option>
+<option value="edgard">Dr Edgard Mariante</option>
+<option value="victor">Dr Victor Masson</option>
+<option value="janine">Dra Janine Radd</option>
+<option value="adalberto">Dr Adalberto Penaforte</option>
+<option value="clennio">Dr Clennio Aredes</option>
+<option value="saladeexames">Sala De Exames</option>
+</select>
+
+<h2>Escolha os Exames</h2>
+
+<label>Exame 1</label>
+<select class="exame">
+<option value="">-- Escolha um exame --</option>
+<option>Campimetria</option>
+<option>Biometria ou Ecobiometria</option>
+<option>Acuidade Visual (PAM)</option>
+<option>Ceratoscopia (Topo)</option>
+<option>Microscopia</option>
+<option>Paquimetria</option>
+<option>Pentacam</option>
+<option>Paquimetria Corneana por OCT</option>
+<option>Tomografia</option>
+<option>Angiografia</option>
+<option>Retinografia</option>
+<option>Mapeamento</option>
+<option>Ultrassonografia</option>
+<option>Curva / TSH / Gonio</option>
+<option>Capsulotomia</option>
+<option>Foto Coagulação (Angio)</option>
+</select>
+
+<label>Exame 2</label>
+<select class="exame">
+<option value="">-- Escolha um exame --</option>
+<option>Campimetria</option>
+<option>Biometria ou Ecobiometria</option>
+<option>Acuidade Visual (PAM)</option>
+<option>Ceratoscopia (Topo)</option>
+<option>Microscopia</option>
+<option>Paquimetria</option>
+<option>Pentacam</option>
+<option>Paquimetria Corneana por OCT</option>
+<option>Tomografia</option>
+<option>Angiografia</option>
+<option>Retinografia</option>
+<option>Mapeamento</option>
+<option>Ultrassonografia</option>
+<option>Curva / TSH / Gonio</option>
+<option>Capsulotomia</option>
+<option>Foto Coagulação (Angio)</option>
+</select>
+
+<label>Exame 3</label>
+<select class="exame">
+    <option value="">-- Escolha um exame --</option>
+<option>Campimetria</option>
+<option>Biometria ou Ecobiometria</option>
+<option>Acuidade Visual (PAM)</option>
+<option>Ceratoscopia (Topo)</option>
+<option>Microscopia</option>
+<option>Paquimetria</option>
+<option>Pentacam</option>
+<option>Paquimetria Corneana por OCT</option>
+<option>Tomografia</option>
+<option>Angiografia</option>
+<option>Retinografia</option>
+<option>Mapeamento</option>
+<option>Ultrassonografia</option>
+<option>Curva / TSH / Gonio</option>
+<option>Capsulotomia</option>
+<option>Foto Coagulação (Angio)</option>
+</select>
+
+<label>Exame 4</label>
+<select class="exame">
+    <option value="">-- Escolha um exame --</option>
+<option>Campimetria</option>
+<option>Biometria ou Ecobiometria</option>
+<option>Acuidade Visual (PAM)</option>
+<option>Ceratoscopia (Topo)</option>
+<option>Microscopia</option>
+<option>Paquimetria</option>
+<option>Pentacam</option>
+<option>Paquimetria Corneana por OCT</option>
+<option>Tomografia</option>
+<option>Angiografia</option>
+<option>Retinografia</option>
+<option>Mapeamento</option>
+<option>Ultrassonografia</option>
+<option>Curva / TSH / Gonio</option>
+<option>Capsulotomia</option>
+<option>Foto Coagulação (Angio)</option>
+</select>
+
+<label>Exame 5</label>
+<select class="exame">
+    <option value="">-- Escolha um exame --</option>
+<option>Campimetria</option>
+<option>Biometria ou Ecobiometria</option>
+<option>Acuidade Visual (PAM)</option>
+<option>Ceratoscopia (Topo)</option>
+<option>Microscopia</option>
+<option>Paquimetria</option>
+<option>Pentacam</option>
+<option>Paquimetria Corneana por OCT</option>
+<option>Tomografia</option>
+<option>Angiografia</option>
+<option>Retinografia</option>
+<option>Mapeamento</option>
+<option>Ultrassonografia</option>
+<option>Curva / TSH / Gonio</option>
+<option>Capsulotomia</option>
+<option>Foto Coagulação (Angio)</option>
+</select>
+
+<label>Exame 6</label>
+<select class="exame">
+    <option value="">-- Escolha um exame --</option>
+<option>Campimetria</option>
+<option>Biometria ou Ecobiometria</option>
+<option>Acuidade Visual (PAM)</option>
+<option>Ceratoscopia (Topo)</option>
+<option>Microscopia</option>
+<option>Paquimetria</option>
+<option>Pentacam</option>
+<option>Paquimetria Corneana por OCT</option>
+<option>Tomografia</option>
+<option>Angiografia</option>
+<option>Retinografia</option>
+<option>Mapeamento</option>
+<option>Ultrassonografia</option>
+<option>Curva / TSH / Gonio</option>
+<option>Capsulotomia</option>
+<option>Foto Coagulação (Angio)</option>
+</select>
+
+<button onclick="verificar()">Confirmar</button>
+
+<div id="resultado">
+Os horários disponíveis aparecerão aqui.
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+<!-- Meu primeiro projeto, basta alterar nomes de medico/exames para poder funcionar com outros fins -->
+function verificar(){
+
+let medico = document.getElementById("medico").value;
+
+let exames = [];
+document.querySelectorAll(".exame").forEach(e=>{
+if(e.value!="") exames.push(e.value);
+});
+
+let resultado = "Nenhum horário configurado para essa combinação ainda.";
+
+if(medico=="adalberto" && 
+exames.includes("Curva / TSH / Gonio") && 
+exames.includes("Paquimetria") &&
+exames.includes("Retinografia") &&
+exames.includes("Paquimetria Corneana por OCT")) {
+
+resultado = `
+Segunda, Terça ou Quarta
+Horários que pode ser marcado 2 de manhã e 2 a tarde
+Manhã 07:40 e 07:50
+Tarde 12:40 e 12:50
+Qualquer dúvida entrar em contato com a secretaria
+`;
+
+}
+
+if(medico=="adalberto" && exames.includes("Retinografia") && exames.includes("Angiografia")){
+
+resultado = `
+Data: 12/04
+Horários disponíveis:
+13:00
+14:30
+16:00
+`;
+
+}
+
+document.getElementById("resultado").innerHTML = resultado;
+
+}
+body{
+font-family: 'Segoe UI', Arial, sans-serif;
+background: linear-gradient(135deg,#dfefff,#f4f9ff);
+padding:30px;
+margin:0;
+}
+
+
+.container{
+background:white;
+padding:30px;
+border-radius:14px;
+max-width:650px;
+margin:auto;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+border-top:6px solid #2e7be6;
+}
+
+
+h2{
+color:#2e7be6;
+margin-top:20px;
+display:flex;
+align-items:center;
+gap:8px;
+}
+
+h2::before{
+content:"👁️";
+}
+
+label{
+font-weight:bold;
+color:#333;
+}
+
+select{
+width:100%;
+padding:10px;
+margin-top:5px;
+margin-bottom:15px;
+border-radius:8px;
+border:1px solid #cfd8e3;
+background:#f8fbff;
+font-size:14px;
+transition:0.2s;
+}
+
+select:focus{
+border-color:#2e7be6;
+outline:none;
+box-shadow:0 0 5px rgba(46,123,230,0.4);
+}
+
+button{
+width:100%;
+padding:12px;
+background:linear-gradient(90deg,#2e7be6,#1c5ec9);
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+transition:0.2s;
+}
+
+button:hover{
+background:linear-gradient(90deg,#1c5ec9,#154a9c);
+transform:scale(1.02);
+}
+
+#resultado{
+background:#eef5ff;
+padding:20px;
+border-radius:10px;
+margin-top:20px;
+border-left:5px solid #2e7be6;
+font-size:15px;
+line-height:1.6;
+white-space:pre-line;
+}
+
+.container:hover{
+box-shadow:0 15px 35px rgba(0,0,0,0.2);
+transition:0.3s;
+}
